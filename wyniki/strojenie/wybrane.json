@@ -1,0 +1,40 @@
+{
+  "mlp": {
+    "ustawienia": {
+      "lr": 0.0001,
+      "zanik_wag": 0.1,
+      "dropout": 0.5
+    },
+    "walidacja_srcc": 0.818970190815871,
+    "liczba_sprawdzonych": 60,
+    "na_brzegu_siatki": [
+      "lr"
+    ]
+  },
+  "mlp_ln": {
+    "ustawienia": {
+      "lr": 0.0001,
+      "zanik_wag": 0.0001,
+      "dropout": 0.7
+    },
+    "walidacja_srcc": 0.8193292538437267,
+    "liczba_sprawdzonych": 60,
+    "na_brzegu_siatki": [
+      "lr",
+      "zanik_wag",
+      "dropout"
+    ]
+  },
+  "fastkan": {
+    "ustawienia": {
+      "lr": 0.0003,
+      "zanik_wag": 1.0,
+      "dropout": 0.5
+    },
+    "walidacja_srcc": 0.8075355514559109,
+    "liczba_sprawdzonych": 60,
+    "na_brzegu_siatki": [
+      "zanik_wag"
+    ]
+  }
+}

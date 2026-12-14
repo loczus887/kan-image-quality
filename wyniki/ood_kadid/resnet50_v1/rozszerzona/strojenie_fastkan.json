@@ -1,0 +1,734 @@
+{
+  "model": "fastkan",
+  "ukryte": [
+    256,
+    64
+  ],
+  "siatka": {
+    "lr": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "zanik_wag": [
+      0.0001,
+      0.01,
+      1.0
+    ],
+    "dropout": [
+      0.0,
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  "siatki": [
+    {
+      "lr": [
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "zanik_wag": [
+        0.0001,
+        0.01,
+        1.0
+      ],
+      "dropout": [
+        0.0,
+        0.3,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "lr": [
+        0.003
+      ],
+      "zanik_wag": [
+        0.0001,
+        0.01,
+        1.0,
+        3.0,
+        10.0
+      ],
+      "dropout": [
+        0.0,
+        0.3,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "lr": [
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "zanik_wag": [
+        3.0,
+        10.0
+      ],
+      "dropout": [
+        0.0,
+        0.3,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "podzialy_strojenia": [
+    0,
+    1
+  ],
+  "najlepszy": {
+    "ustawienia": {
+      "lr": 0.003,
+      "zanik_wag": 3.0,
+      "dropout": 0.3
+    },
+    "walidacja_srcc": 0.6814
+  },
+  "wszystkie": [
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.3528651849303779
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.47849381875316377
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5183677803800727
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.4391842151566529
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.35612612968193424
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.4770782025253468
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5134837463476314
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.31236706260651226
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5370746116997369
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.5606781473073519
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5079007269508642
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.4876449710051344
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5652057990035799
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.5583371677611185
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.4935944681374368
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.3150805267692165
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5693026770156765
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.558774761513958
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.531742688140632
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.3291945301507925
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6137912581516912
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6131576590634297
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5871678640368854
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.674180094541921
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5643145717259028
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.594089535281562
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5792308853428256
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.1903265167427099
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5481851733096212
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.5825537956785156
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.568424173901849
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.059741267823715666
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6569927182095139
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6686647447427979
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6735284141318918
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6629091223313504
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6028
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6504
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.2969
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": -0.0254
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.5986
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.639
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.2889
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": -0.0343
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6612
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6808
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6742
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6722
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 3.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6646
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 3.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6814
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 3.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6494
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 3.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6288
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 10.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6554
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 10.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6409
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 10.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.5838
+    },
+    {
+      "ustawienia": {
+        "lr": 0.003,
+        "zanik_wag": 10.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": NaN
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 3.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6234
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 3.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.636
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 3.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6598
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 3.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6552
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 10.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6601
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 10.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6636
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 10.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6614
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 10.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6481
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 3.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6457
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 3.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6707
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 3.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.669
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 3.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6612
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 10.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6734
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 10.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6588
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 10.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6554
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 10.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6383
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 3.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6499
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 3.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6694
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 3.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6604
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 3.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.648
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 10.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.6634111999687786
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 10.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.6636360290858416
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 10.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.6625691739578128
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 10.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.6063231572867103
+    }
+  ]
+}

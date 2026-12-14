@@ -1,0 +1,475 @@
+{
+  "model": "mlp",
+  "ukryte": [
+    1498,
+    374
+  ],
+  "siatka": {
+    "lr": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "zanik_wag": [
+      0.0001,
+      0.01,
+      1.0
+    ],
+    "dropout": [
+      0.0,
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  "podzialy_strojenia": [
+    2,
+    3
+  ],
+  "najlepszy": {
+    "ustawienia": {
+      "lr": 0.001,
+      "zanik_wag": 0.0001,
+      "dropout": 0.7
+    },
+    "walidacja_srcc": 0.8376652860745157,
+    "walidacja_srcc_podzialy": [
+      0.8282754562888565,
+      0.8470551158601751
+    ]
+  },
+  "wszystkie": [
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8226806209337809,
+      "walidacja_srcc_podzialy": [
+        0.8087634061972467,
+        0.836597835670315
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.828393198862011,
+      "walidacja_srcc_podzialy": [
+        0.8182721167484974,
+        0.8385142809755246
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8338881446259923,
+      "walidacja_srcc_podzialy": [
+        0.8252921348571148,
+        0.8424841543948696
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.834433697071412,
+      "walidacja_srcc_podzialy": [
+        0.824559563352992,
+        0.8443078307898321
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8227090100886597,
+      "walidacja_srcc_podzialy": [
+        0.8087338031068045,
+        0.8366842170705149
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8281326225321644,
+      "walidacja_srcc_podzialy": [
+        0.8178755439315232,
+        0.8383897011328056
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8323584671984217,
+      "walidacja_srcc_podzialy": [
+        0.8221387075898462,
+        0.8425782268069971
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8344950118737748,
+      "walidacja_srcc_podzialy": [
+        0.8244339083169728,
+        0.8445561154305767
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8232194104432509,
+      "walidacja_srcc_podzialy": [
+        0.8088818339386994,
+        0.8375569869478023
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8286460191931382,
+      "walidacja_srcc_podzialy": [
+        0.8183034291491027,
+        0.8389886092371736
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8323788067272523,
+      "walidacja_srcc_podzialy": [
+        0.8213880032149655,
+        0.843369610239539
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8351303558728862,
+      "walidacja_srcc_podzialy": [
+        0.8252115475847746,
+        0.8450491641609977
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8253302012353766,
+      "walidacja_srcc_podzialy": [
+        0.8196317236285257,
+        0.8310286788422275
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8306391171903872,
+      "walidacja_srcc_podzialy": [
+        0.8190834951426409,
+        0.8421947392381335
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8324140523908665,
+      "walidacja_srcc_podzialy": [
+        0.823226297905111,
+        0.8416018068766219
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8362855420822963,
+      "walidacja_srcc_podzialy": [
+        0.8271658844215808,
+        0.8454051997430119
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8241687602618124,
+      "walidacja_srcc_podzialy": [
+        0.8174435985021179,
+        0.830893922021507
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8312259174628026,
+      "walidacja_srcc_podzialy": [
+        0.8201472466091003,
+        0.8423045883165049
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8323353805762141,
+      "walidacja_srcc_podzialy": [
+        0.8232667825063816,
+        0.8414039786460467
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8356150340919901,
+      "walidacja_srcc_podzialy": [
+        0.8262361487961757,
+        0.8449939193878044
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8194518435362425,
+      "walidacja_srcc_podzialy": [
+        0.8063604952776832,
+        0.8325431917948017
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8314042235549424,
+      "walidacja_srcc_podzialy": [
+        0.8198037273633578,
+        0.8430047197465269
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8325116678438931,
+      "walidacja_srcc_podzialy": [
+        0.8227637857872064,
+        0.8422595499005798
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8365599090457293,
+      "walidacja_srcc_podzialy": [
+        0.8275459402263386,
+        0.84557387786512
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8288280204834926,
+      "walidacja_srcc_podzialy": [
+        0.8192450927484672,
+        0.8384109482185179
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8280132259385642,
+      "walidacja_srcc_podzialy": [
+        0.8149629554292794,
+        0.841063496447849
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8313958064340179,
+      "walidacja_srcc_podzialy": [
+        0.8196921802413664,
+        0.8430994326266694
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.0001,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8376652860745157,
+      "walidacja_srcc_podzialy": [
+        0.8282754562888565,
+        0.8470551158601751
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8295672140567476,
+      "walidacja_srcc_podzialy": [
+        0.8207605565296133,
+        0.8383738715838819
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8261643072616528,
+      "walidacja_srcc_podzialy": [
+        0.8133335712267142,
+        0.8389950432965914
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8324047228631524,
+      "walidacja_srcc_podzialy": [
+        0.8194295826629364,
+        0.8453798630633684
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.01,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.833426461589462,
+      "walidacja_srcc_podzialy": [
+        0.8235220000181649,
+        0.843330923160759
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.0
+      },
+      "walidacja_srcc": 0.8265310100081177,
+      "walidacja_srcc_podzialy": [
+        0.8146129786404518,
+        0.8384490413757836
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.3
+      },
+      "walidacja_srcc": 0.8238213907334779,
+      "walidacja_srcc_podzialy": [
+        0.8114144248510121,
+        0.8362283566159436
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8285622535971605,
+      "walidacja_srcc_podzialy": [
+        0.8166748728976149,
+        0.8404496342967062
+      ]
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.7
+      },
+      "walidacja_srcc": 0.8334969577357435,
+      "walidacja_srcc_podzialy": [
+        0.822476416149124,
+        0.844517499322363
+      ]
+    }
+  ]
+}

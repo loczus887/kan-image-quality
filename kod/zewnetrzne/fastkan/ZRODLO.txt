@@ -1,0 +1,1 @@
+Zrodlo: https://github.com/ZiyaoLi/fast-kan (plik fastkan/fastkan.py), Apache-2.0, pobrane 23.11.2026, bez zmian.

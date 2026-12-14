@@ -1,0 +1,1 @@
+wybrane siatki RBF: 8; ustawienia: --lr 0.0003 --zanik_wag 1.0 --dropout 0.5

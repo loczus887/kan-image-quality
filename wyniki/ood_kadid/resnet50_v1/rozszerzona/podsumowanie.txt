@@ -1,0 +1,3 @@
+resnet50_v1 mlp: nowe ustawienia, OOD powtorzone
+resnet50_v1 mlp_dopasowany: nowe ustawienia, OOD powtorzone
+resnet50_v1 fastkan: nowe ustawienia, OOD powtorzone

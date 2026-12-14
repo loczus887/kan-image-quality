@@ -1,0 +1,296 @@
+{
+  "argumenty": {
+    "cechy": "cechy/koniq10k_resnet50_v1.npz",
+    "csv": "dane/koniq10k/koniq10k_scores.csv",
+    "podzialy": "cechy/podzialy_koniq10k.npz",
+    "model": "mlp",
+    "ukryte": [
+      64,
+      16
+    ],
+    "liczba_siatek": 8,
+    "partia": 128,
+    "epoki": 200,
+    "cierpliwosc": 20,
+    "podzialy_strojenia": [
+      0,
+      1
+    ],
+    "nazwa": "mlp_h64",
+    "katalog_wynikow": "wyniki/seria"
+  },
+  "siatka": {
+    "lr": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "zanik_wag": [
+      0.1,
+      1.0
+    ],
+    "dropout": [
+      0.5
+    ]
+  },
+  "strojenie": [
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 0.1,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8127850404886744
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8150458434170267
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 0.1,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8146473389018485
+    },
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8152004654089028
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 0.1,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8108301463335463
+    },
+    {
+      "ustawienia": {
+        "lr": 0.001,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.8069003258116366
+    }
+  ],
+  "najlepszy": {
+    "ustawienia": {
+      "lr": 0.0003,
+      "zanik_wag": 1.0,
+      "dropout": 0.5
+    },
+    "walidacja_srcc": 0.8152004654089028
+  },
+  "wyniki": [
+    {
+      "test": {
+        "srcc": 0.7974988957450753,
+        "plcc": 0.8283492922782898,
+        "krcc": 0.6059828400611877,
+        "rmse": 0.3097001612186432
+      },
+      "walidacja": {
+        "srcc": 0.812952148299809,
+        "plcc": 0.827782928943634,
+        "krcc": 0.6175631880760193,
+        "rmse": 0.30468177795410156
+      },
+      "najlepsza_epoka": 62,
+      "przetrenowane_epoki": 82,
+      "czas_treningu_s": 5.182394027709961,
+      "czas_wnioskowania_test_s": 0.0013413429260253906,
+      "parametry": 132193,
+      "podzial": 0
+    },
+    {
+      "test": {
+        "srcc": 0.8015820828837346,
+        "plcc": 0.8297979831695557,
+        "krcc": 0.609341561794281,
+        "rmse": 0.3107668459415436
+      },
+      "walidacja": {
+        "srcc": 0.8174487825179966,
+        "plcc": 0.8434916138648987,
+        "krcc": 0.6258622407913208,
+        "rmse": 0.30628371238708496
+      },
+      "najlepsza_epoka": 43,
+      "przetrenowane_epoki": 63,
+      "czas_treningu_s": 4.739410877227783,
+      "czas_wnioskowania_test_s": 0.0014836788177490234,
+      "parametry": 132193,
+      "podzial": 1
+    },
+    {
+      "test": {
+        "srcc": 0.8044126884383267,
+        "plcc": 0.83090740442276,
+        "krcc": 0.6097835302352905,
+        "rmse": 0.31231701374053955
+      },
+      "walidacja": {
+        "srcc": 0.7954412871161278,
+        "plcc": 0.8260927796363831,
+        "krcc": 0.6025256514549255,
+        "rmse": 0.3074658215045929
+      },
+      "najlepsza_epoka": 42,
+      "przetrenowane_epoki": 62,
+      "czas_treningu_s": 5.243445873260498,
+      "czas_wnioskowania_test_s": 0.0014655590057373047,
+      "parametry": 132193,
+      "podzial": 2
+    },
+    {
+      "test": {
+        "srcc": 0.808968899018639,
+        "plcc": 0.8322325944900513,
+        "krcc": 0.615354597568512,
+        "rmse": 0.31032511591911316
+      },
+      "walidacja": {
+        "srcc": 0.8040452912973804,
+        "plcc": 0.8272268772125244,
+        "krcc": 0.6109391450881958,
+        "rmse": 0.3107692301273346
+      },
+      "najlepsza_epoka": 48,
+      "przetrenowane_epoki": 68,
+      "czas_treningu_s": 4.764630079269409,
+      "czas_wnioskowania_test_s": 0.0013382434844970703,
+      "parametry": 132193,
+      "podzial": 3
+    },
+    {
+      "test": {
+        "srcc": 0.7968065225640455,
+        "plcc": 0.826691210269928,
+        "krcc": 0.6049761176109314,
+        "rmse": 0.3146953880786896
+      },
+      "walidacja": {
+        "srcc": 0.7854443155459503,
+        "plcc": 0.8194296360015869,
+        "krcc": 0.5933679342269897,
+        "rmse": 0.3054594099521637
+      },
+      "najlepsza_epoka": 28,
+      "przetrenowane_epoki": 48,
+      "czas_treningu_s": 3.351614475250244,
+      "czas_wnioskowania_test_s": 0.0013377666473388672,
+      "parametry": 132193,
+      "podzial": 4
+    },
+    {
+      "test": {
+        "srcc": 0.7960641850508492,
+        "plcc": 0.8163356781005859,
+        "krcc": 0.6034061312675476,
+        "rmse": 0.32028913497924805
+      },
+      "walidacja": {
+        "srcc": 0.8179159253009338,
+        "plcc": 0.8404435515403748,
+        "krcc": 0.6224339604377747,
+        "rmse": 0.30793479084968567
+      },
+      "najlepsza_epoka": 44,
+      "przetrenowane_epoki": 64,
+      "czas_treningu_s": 5.080315113067627,
+      "czas_wnioskowania_test_s": 0.0014946460723876953,
+      "parametry": 132193,
+      "podzial": 5
+    },
+    {
+      "test": {
+        "srcc": 0.7871096110210754,
+        "plcc": 0.8320163488388062,
+        "krcc": 0.597619354724884,
+        "rmse": 0.31796401739120483
+      },
+      "walidacja": {
+        "srcc": 0.8132248967702528,
+        "plcc": 0.8216381072998047,
+        "krcc": 0.6193237900733948,
+        "rmse": 0.33573809266090393
+      },
+      "najlepsza_epoka": 26,
+      "przetrenowane_epoki": 46,
+      "czas_treningu_s": 3.7401700019836426,
+      "czas_wnioskowania_test_s": 0.0014505386352539062,
+      "parametry": 132193,
+      "podzial": 6
+    },
+    {
+      "test": {
+        "srcc": 0.8082103657760821,
+        "plcc": 0.8410701155662537,
+        "krcc": 0.6148203015327454,
+        "rmse": 0.3111201226711273
+      },
+      "walidacja": {
+        "srcc": 0.7898660402912797,
+        "plcc": 0.8254035115242004,
+        "krcc": 0.5987357497215271,
+        "rmse": 0.326504111289978
+      },
+      "najlepsza_epoka": 55,
+      "przetrenowane_epoki": 75,
+      "czas_treningu_s": 5.30450177192688,
+      "czas_wnioskowania_test_s": 0.0013194084167480469,
+      "parametry": 132193,
+      "podzial": 7
+    },
+    {
+      "test": {
+        "srcc": 0.8074421904635403,
+        "plcc": 0.8341721296310425,
+        "krcc": 0.6174266934394836,
+        "rmse": 0.31329354643821716
+      },
+      "walidacja": {
+        "srcc": 0.8184959537754092,
+        "plcc": 0.8302196860313416,
+        "krcc": 0.6239306926727295,
+        "rmse": 0.31705528497695923
+      },
+      "najlepsza_epoka": 52,
+      "przetrenowane_epoki": 72,
+      "czas_treningu_s": 4.917773246765137,
+      "czas_wnioskowania_test_s": 0.0013680458068847656,
+      "parametry": 132193,
+      "podzial": 8
+    },
+    {
+      "test": {
+        "srcc": 0.821112472379417,
+        "plcc": 0.8445346355438232,
+        "krcc": 0.6299576163291931,
+        "rmse": 0.3038680851459503
+      },
+      "walidacja": {
+        "srcc": 0.7782155880929819,
+        "plcc": 0.8209618926048279,
+        "krcc": 0.5845250487327576,
+        "rmse": 0.32174205780029297
+      },
+      "najlepsza_epoka": 51,
+      "przetrenowane_epoki": 71,
+      "czas_treningu_s": 5.13831090927124,
+      "czas_wnioskowania_test_s": 0.001325368881225586,
+      "parametry": 132193,
+      "podzial": 9
+    }
+  ]
+}

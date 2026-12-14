@@ -1,0 +1,366 @@
+{
+  "srednie": {
+    "brak": {
+      "mlp": {
+        "niewidziane": 0.7619606930738992,
+        "niewidziane_odch": 0.0314659655526305,
+        "widziane": 0.7619607380469291
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.7649299654557933,
+        "niewidziane_odch": 0.02793284433888648,
+        "widziane": 0.764929983625003
+      },
+      "fastkan": {
+        "niewidziane": 0.7239599308367876,
+        "niewidziane_odch": 0.05351325949490181,
+        "widziane": 0.7239599104435328
+      }
+    },
+    "rozmycie": {
+      "mlp": {
+        "niewidziane": 0.804885040653034,
+        "niewidziane_odch": 0.03990866315272394,
+        "widziane": 0.7457195757397793
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.7962673552544739,
+        "niewidziane_odch": 0.03196540704788663,
+        "widziane": 0.7558106217937384
+      },
+      "fastkan": {
+        "niewidziane": 0.7571373417960074,
+        "niewidziane_odch": 0.054448449413425165,
+        "widziane": 0.6917565986805243
+      }
+    },
+    "kolor": {
+      "mlp": {
+        "niewidziane": 0.591150792880411,
+        "niewidziane_odch": 0.03592994966265839,
+        "widziane": 0.7506132690106628
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.590569184775314,
+        "niewidziane_odch": 0.048582231542457485,
+        "widziane": 0.7471490817092008
+      },
+      "fastkan": {
+        "niewidziane": 0.5444766803968113,
+        "niewidziane_odch": 0.06704253895006955,
+        "widziane": 0.6925897695508768
+      }
+    },
+    "kompresja": {
+      "mlp": {
+        "niewidziane": 0.7495041489260706,
+        "niewidziane_odch": 0.03681402037860982,
+        "widziane": 0.7472730456987275
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.7452666474149404,
+        "niewidziane_odch": 0.04449879131186209,
+        "widziane": 0.7560499301656637
+      },
+      "fastkan": {
+        "niewidziane": 0.738870963697859,
+        "niewidziane_odch": 0.028803247964257636,
+        "widziane": 0.7173237619239062
+      }
+    },
+    "szum": {
+      "mlp": {
+        "niewidziane": 0.591915217478254,
+        "niewidziane_odch": 0.07133440770331373,
+        "widziane": 0.772842241996629
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.6030599570951884,
+        "niewidziane_odch": 0.05611489313842424,
+        "widziane": 0.7734174873338118
+      },
+      "fastkan": {
+        "niewidziane": 0.5381489972147419,
+        "niewidziane_odch": 0.058443734093674864,
+        "widziane": 0.7460999518239155
+      }
+    },
+    "jasnosc": {
+      "mlp": {
+        "niewidziane": 0.3767382826632301,
+        "niewidziane_odch": 0.08051974941067723,
+        "widziane": 0.7753676081521093
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.3808591844268322,
+        "niewidziane_odch": 0.0483919612621323,
+        "widziane": 0.7842899096130064
+      },
+      "fastkan": {
+        "niewidziane": 0.30354975898353964,
+        "niewidziane_odch": 0.07689074865802556,
+        "widziane": 0.7317122123097268
+      }
+    },
+    "przestrzenne": {
+      "mlp": {
+        "niewidziane": 0.594076785669456,
+        "niewidziane_odch": 0.04048319473221376,
+        "widziane": 0.7960906617099022
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.5792479829099456,
+        "niewidziane_odch": 0.054945080543477194,
+        "widziane": 0.7802935037196381
+      },
+      "fastkan": {
+        "niewidziane": 0.5492054704343934,
+        "niewidziane_odch": 0.06327473327234612,
+        "widziane": 0.7704763209949111
+      }
+    },
+    "ostrosc_kontrast": {
+      "mlp": {
+        "niewidziane": 0.6207735465648522,
+        "niewidziane_odch": 0.024312835401958496,
+        "widziane": 0.7541110568865176
+      },
+      "mlp_dopasowany": {
+        "niewidziane": 0.6464000187313423,
+        "niewidziane_odch": 0.0470666706637362,
+        "widziane": 0.7649390846872886
+      },
+      "fastkan": {
+        "niewidziane": 0.6023276221314713,
+        "niewidziane_odch": 0.025961813019214852,
+        "widziane": 0.7215286814178455
+      }
+    }
+  },
+  "pary": [
+    {
+      "grupa": "brak",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.038000762237111574,
+      "przedzial_nadeau_bengio": [
+        -0.009817506283384222,
+        0.08581903075760737
+      ],
+      "p_nadeau_bengio": 0.10577218688793959,
+      "wygrane_a": 9,
+      "wygrane_b": 1,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "brak",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.04097003461900561,
+      "przedzial_nadeau_bengio": [
+        -0.010718681992745678,
+        0.0926587512307569
+      ],
+      "p_nadeau_bengio": 0.106555234811905,
+      "wygrane_a": 9,
+      "wygrane_b": 1,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "rozmycie",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.04774769885702664,
+      "przedzial_nadeau_bengio": [
+        0.012521719563491095,
+        0.0829736781505622
+      ],
+      "p_nadeau_bengio": 0.013434477828684175,
+      "wygrane_a": 9,
+      "wygrane_b": 1,
+      "p_nadeau_bengio_holm": 0.16521707032292407
+    },
+    {
+      "grupa": "rozmycie",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.03913001345846654,
+      "przedzial_nadeau_bengio": [
+        -0.0038260967696141304,
+        0.08208612368654722
+      ],
+      "p_nadeau_bengio": 0.06940515504432172,
+      "wygrane_a": 9,
+      "wygrane_b": 1,
+      "p_nadeau_bengio_holm": 0.5552412403545738
+    },
+    {
+      "grupa": "kolor",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.046674112483599636,
+      "przedzial_nadeau_bengio": [
+        0.00616005396064663,
+        0.08718817100655264
+      ],
+      "p_nadeau_bengio": 0.028451588706590186,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.28451588706590186
+    },
+    {
+      "grupa": "kolor",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.04609250437850257,
+      "przedzial_nadeau_bengio": [
+        -0.001511540155906238,
+        0.09369654891291138
+      ],
+      "p_nadeau_bengio": 0.056220150272015545,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.5059813524481399
+    },
+    {
+      "grupa": "kompresja",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.01063318522821155,
+      "przedzial_nadeau_bengio": [
+        -0.006246217435968388,
+        0.02751258789239149
+      ],
+      "p_nadeau_bengio": 0.18788602611366206,
+      "wygrane_a": 7,
+      "wygrane_b": 3,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "kompresja",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.006395683717081236,
+      "przedzial_nadeau_bengio": [
+        -0.02389427749197154,
+        0.036685644926134006
+      ],
+      "p_nadeau_bengio": 0.6442853245259245,
+      "wygrane_a": 7,
+      "wygrane_b": 3,
+      "p_nadeau_bengio_holm": 0.6442853245259245
+    },
+    {
+      "grupa": "szum",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.05376622026351215,
+      "przedzial_nadeau_bengio": [
+        0.013147518885498408,
+        0.0943849216415259
+      ],
+      "p_nadeau_bengio": 0.015093414045548745,
+      "wygrane_a": 9,
+      "wygrane_b": 1,
+      "p_nadeau_bengio_holm": 0.16602755450103618
+    },
+    {
+      "grupa": "szum",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.06491095988044662,
+      "przedzial_nadeau_bengio": [
+        0.036888563970871584,
+        0.09293335579002165
+      ],
+      "p_nadeau_bengio": 0.0005347248919999823,
+      "wygrane_a": 10,
+      "wygrane_b": 0,
+      "p_nadeau_bengio_holm": 0.008555598271999717
+    },
+    {
+      "grupa": "jasnosc",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.07318852367969055,
+      "przedzial_nadeau_bengio": [
+        0.019792091481185874,
+        0.1265849558781952
+      ],
+      "p_nadeau_bengio": 0.012709005409455697,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.16521707032292407
+    },
+    {
+      "grupa": "jasnosc",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.07730942544329254,
+      "przedzial_nadeau_bengio": [
+        0.02656434878182478,
+        0.1280545021047603
+      ],
+      "p_nadeau_bengio": 0.007316582485429777,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.10974873728144666
+    },
+    {
+      "grupa": "przestrzenne",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.044871315235062624,
+      "przedzial_nadeau_bengio": [
+        -0.011314364433148726,
+        0.10105699490327397
+      ],
+      "p_nadeau_bengio": 0.10429239436499019,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "przestrzenne",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.03004251247555233,
+      "przedzial_nadeau_bengio": [
+        -0.005780844238587119,
+        0.06586586918969178
+      ],
+      "p_nadeau_bengio": 0.09030421789460347,
+      "wygrane_a": 7,
+      "wygrane_b": 3,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "ostrosc_kontrast",
+      "a": "mlp",
+      "b": "fastkan",
+      "roznica": 0.018445924433380965,
+      "przedzial_nadeau_bengio": [
+        -0.006188802339052727,
+        0.043080651205814655
+      ],
+      "p_nadeau_bengio": 0.1245384932588527,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.6321295252622243
+    },
+    {
+      "grupa": "ostrosc_kontrast",
+      "a": "mlp_dopasowany",
+      "b": "fastkan",
+      "roznica": 0.0440723965998711,
+      "przedzial_nadeau_bengio": [
+        0.01388549462148202,
+        0.07425929857826018
+      ],
+      "p_nadeau_bengio": 0.00919005297545149,
+      "wygrane_a": 8,
+      "wygrane_b": 2,
+      "p_nadeau_bengio_holm": 0.12866074165632085
+    }
+  ]
+}

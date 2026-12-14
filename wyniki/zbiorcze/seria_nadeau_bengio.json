@@ -1,0 +1,186 @@
+{
+  "stosunek": 0.28571428571428575,
+  "rodzina_holma_serii": 8,
+  "pary": [
+    {
+      "ukryte_fastkan": 32,
+      "odniesienie": "mlp_dopasowany",
+      "parametry_fastkan": 596417,
+      "parametry_odniesienia": 595580,
+      "srcc_fastkan": 0.7886645953035202,
+      "srcc_odniesienia": 0.8057553552600144,
+      "roznica_fastkan_minus_odniesienie": -0.017090759956494173,
+      "przedzial_nadeau_bengio": [
+        -0.02863360769112179,
+        -0.005547912221866553
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.008531241895140478,
+      "p_nadeau_bengio_holm": 0.008531241895140478,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 32,
+      "odniesienie": "mlp",
+      "parametry_fastkan": 596417,
+      "parametry_odniesienia": 65841,
+      "srcc_fastkan": 0.7886645953035202,
+      "srcc_odniesienia": 0.8020363454458759,
+      "roznica_fastkan_minus_odniesienie": -0.013371750142355532,
+      "przedzial_nadeau_bengio": [
+        -0.019997475593862064,
+        -0.006746024690849001
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.0013557955350893421,
+      "p_nadeau_bengio_holm": 0.0054231821403573684,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 64,
+      "odniesienie": "mlp_dopasowany",
+      "parametry_fastkan": 1193345,
+      "parametry_odniesienia": 1193283,
+      "srcc_fastkan": 0.7879899660630775,
+      "srcc_odniesienia": 0.8060993614362228,
+      "roznica_fastkan_minus_odniesienie": -0.018109395373145466,
+      "przedzial_nadeau_bengio": [
+        -0.02753989206528527,
+        -0.008678898681005662
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.0018664660467130124,
+      "p_nadeau_bengio_holm": 0.005599398140139037,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 64,
+      "odniesienie": "mlp",
+      "parametry_fastkan": 1193345,
+      "parametry_odniesienia": 132193,
+      "srcc_fastkan": 0.7879899660630775,
+      "srcc_odniesienia": 0.8029207913340783,
+      "roznica_fastkan_minus_odniesienie": -0.014930825271001003,
+      "przedzial_nadeau_bengio": [
+        -0.021059417860421592,
+        -0.008802232681580414
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.00037472128481852923,
+      "p_nadeau_bengio_holm": 0.0022483277089111755,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 128,
+      "odniesienie": "mlp_dopasowany",
+      "parametry_fastkan": 2401025,
+      "parametry_odniesienia": 2401881,
+      "srcc_fastkan": 0.7838059445367127,
+      "srcc_odniesienia": 0.8044133855009719,
+      "roznica_fastkan_minus_odniesienie": -0.02060744096425925,
+      "przedzial_nadeau_bengio": [
+        -0.028669526008799875,
+        -0.012545355919718625
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.000265304035426964,
+      "p_nadeau_bengio_holm": 0.001857128247988748,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 128,
+      "odniesienie": "mlp",
+      "parametry_fastkan": 2401025,
+      "parametry_odniesienia": 266433,
+      "srcc_fastkan": 0.7838059445367127,
+      "srcc_odniesienia": 0.8062433207137047,
+      "roznica_fastkan_minus_odniesienie": -0.022437376176992173,
+      "przedzial_nadeau_bengio": [
+        -0.029352104085920743,
+        -0.015522648268063603
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 4.371791626050664e-05,
+      "p_nadeau_bengio_holm": 0.0003497433300840531,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 256,
+      "odniesienie": "mlp_dopasowany",
+      "parametry_fastkan": 4871681,
+      "parametry_odniesienia": 4871213,
+      "srcc_fastkan": 0.7895608115165202,
+      "srcc_odniesienia": 0.8054900792564871,
+      "roznica_fastkan_minus_odniesienie": -0.015929267739966935,
+      "przedzial_nadeau_bengio": [
+        -0.027870820096056334,
+        -0.003987715383877535
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.014536358654029982,
+      "p_nadeau_bengio_holm": 0.14536358654029982,
+      "rodzina": "tabela 2"
+    },
+    {
+      "ukryte_fastkan": 256,
+      "odniesienie": "mlp",
+      "parametry_fastkan": 4871681,
+      "parametry_odniesienia": 541057,
+      "srcc_fastkan": 0.7895608115165202,
+      "srcc_odniesienia": 0.805312851539014,
+      "roznica_fastkan_minus_odniesienie": -0.015752040022493898,
+      "przedzial_nadeau_bengio": [
+        -0.025346859294220175,
+        -0.006157220750767621
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.004816311583251104,
+      "p_nadeau_bengio_holm": 0.05297942741576214,
+      "rodzina": "tabela 2"
+    },
+    {
+      "ukryte_fastkan": 512,
+      "odniesienie": "mlp_dopasowany",
+      "parametry_fastkan": 10034177,
+      "parametry_odniesienia": 10033031,
+      "srcc_fastkan": 0.7918593627134725,
+      "srcc_odniesienia": 0.8044290517937742,
+      "roznica_fastkan_minus_odniesienie": -0.012569689080301783,
+      "przedzial_nadeau_bengio": [
+        -0.0195944604393229,
+        -0.005544917721280666
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.002894635243222702,
+      "p_nadeau_bengio_holm": 0.005789270486445404,
+      "rodzina": "seria"
+    },
+    {
+      "ukryte_fastkan": 512,
+      "odniesienie": "mlp",
+      "parametry_fastkan": 10034177,
+      "parametry_odniesienia": 1114881,
+      "srcc_fastkan": 0.7918593627134725,
+      "srcc_odniesienia": 0.8071917124662766,
+      "roznica_fastkan_minus_odniesienie": -0.015332349752804175,
+      "przedzial_nadeau_bengio": [
+        -0.02244657887494393,
+        -0.008218120630664419
+      ],
+      "wygrane_fastkan": 0,
+      "wygrane_odniesienia": 10,
+      "p_nadeau_bengio": 0.0008770314117999731,
+      "p_nadeau_bengio_holm": 0.0043851570589998655,
+      "rodzina": "seria"
+    }
+  ]
+}

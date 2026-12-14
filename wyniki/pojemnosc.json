@@ -1,0 +1,53 @@
+[
+  {
+    "model": "fastkan",
+    "ukryte": [
+      256,
+      64
+    ],
+    "liczba_siatek": 8,
+    "parametry": 4871681,
+    "flopy_macierzowe_na_obraz": 9733248
+  },
+  {
+    "model": "fastkan_bez_bazy",
+    "ukryte": [
+      256,
+      64
+    ],
+    "liczba_siatek": 8,
+    "parametry": 4330624,
+    "flopy_macierzowe_na_obraz": 8651776
+  },
+  {
+    "model": "mlp",
+    "ukryte": [
+      256,
+      64
+    ],
+    "liczba_siatek": 8,
+    "parametry": 541057,
+    "flopy_macierzowe_na_obraz": 1081472
+  },
+  {
+    "model": "mlp_ln",
+    "ukryte": [
+      256,
+      64
+    ],
+    "liczba_siatek": 8,
+    "parametry": 545153,
+    "flopy_macierzowe_na_obraz": 1081472
+  },
+  {
+    "model": "mlp",
+    "ukryte": [
+      1925,
+      481
+    ],
+    "liczba_siatek": 8,
+    "parametry": 4871213,
+    "flopy_macierzowe_na_obraz": 9737612,
+    "uwaga": "MLP z liczba parametrow dopasowana do FastKAN"
+  }
+]

@@ -1,0 +1,224 @@
+{
+  "argumenty": {
+    "cechy": "cechy/koniq10k_resnet50_v1.npz",
+    "csv": "dane/koniq10k/koniq10k_scores.csv",
+    "podzialy": "cechy/podzialy_koniq10k.npz",
+    "model": "mlp_ln",
+    "ukryte": [
+      256,
+      64
+    ],
+    "lr": 0.0001,
+    "dropout": 0.7,
+    "liczba_siatek": 8,
+    "zanik_wag": 0.0001,
+    "partia": 128,
+    "epoki": 200,
+    "cierpliwosc": 20,
+    "liczba_podzialow": 0,
+    "nazwa": "mlp_ln",
+    "katalog_wynikow": "wyniki/glowne"
+  },
+  "wyniki": [
+    {
+      "test": {
+        "srcc": 0.7999761052076715,
+        "plcc": 0.8298635482788086,
+        "krcc": 0.6090110540390015,
+        "rmse": 0.30971089005470276
+      },
+      "walidacja": {
+        "srcc": 0.8163880185441,
+        "plcc": 0.8242571353912354,
+        "krcc": 0.6228604912757874,
+        "rmse": 0.30737823247909546
+      },
+      "najlepsza_epoka": 110,
+      "przetrenowane_epoki": 130,
+      "czas_treningu_s": 13.446374654769897,
+      "czas_wnioskowania_test_s": 0.002744436264038086,
+      "parametry": 545153,
+      "podzial": 0
+    },
+    {
+      "test": {
+        "srcc": 0.7999047858565032,
+        "plcc": 0.82684725522995,
+        "krcc": 0.6080310344696045,
+        "rmse": 0.3109793961048126
+      },
+      "walidacja": {
+        "srcc": 0.8222704891433534,
+        "plcc": 0.8397753238677979,
+        "krcc": 0.6294112205505371,
+        "rmse": 0.3079010248184204
+      },
+      "najlepsza_epoka": 63,
+      "przetrenowane_epoki": 83,
+      "czas_treningu_s": 8.442200899124146,
+      "czas_wnioskowania_test_s": 0.0018067359924316406,
+      "parametry": 545153,
+      "podzial": 1
+    },
+    {
+      "test": {
+        "srcc": 0.8044437898211644,
+        "plcc": 0.8280401825904846,
+        "krcc": 0.6103217601776123,
+        "rmse": 0.30796465277671814
+      },
+      "walidacja": {
+        "srcc": 0.799705749337133,
+        "plcc": 0.8273148536682129,
+        "krcc": 0.6066643595695496,
+        "rmse": 0.3017328977584839
+      },
+      "najlepsza_epoka": 112,
+      "przetrenowane_epoki": 132,
+      "czas_treningu_s": 14.403228282928467,
+      "czas_wnioskowania_test_s": 0.0020546913146972656,
+      "parametry": 545153,
+      "podzial": 2
+    },
+    {
+      "test": {
+        "srcc": 0.8094341793441631,
+        "plcc": 0.8298764824867249,
+        "krcc": 0.6164509654045105,
+        "rmse": 0.3065358102321625
+      },
+      "walidacja": {
+        "srcc": 0.7996446296897072,
+        "plcc": 0.8164606690406799,
+        "krcc": 0.6071761250495911,
+        "rmse": 0.31290602684020996
+      },
+      "najlepsza_epoka": 70,
+      "przetrenowane_epoki": 90,
+      "czas_treningu_s": 21.19918441772461,
+      "czas_wnioskowania_test_s": 0.0034639835357666016,
+      "parametry": 545153,
+      "podzial": 3
+    },
+    {
+      "test": {
+        "srcc": 0.8059622073449842,
+        "plcc": 0.8318157196044922,
+        "krcc": 0.6146573424339294,
+        "rmse": 0.3074975907802582
+      },
+      "walidacja": {
+        "srcc": 0.7906543409423263,
+        "plcc": 0.8195134401321411,
+        "krcc": 0.5981517434120178,
+        "rmse": 0.3038783669471741
+      },
+      "najlepsza_epoka": 94,
+      "przetrenowane_epoki": 114,
+      "czas_treningu_s": 26.900912046432495,
+      "czas_wnioskowania_test_s": 0.003366708755493164,
+      "parametry": 545153,
+      "podzial": 4
+    },
+    {
+      "test": {
+        "srcc": 0.7971121050930037,
+        "plcc": 0.8170396685600281,
+        "krcc": 0.6037821769714355,
+        "rmse": 0.3201749622821808
+      },
+      "walidacja": {
+        "srcc": 0.8233641744397854,
+        "plcc": 0.8445336818695068,
+        "krcc": 0.629444420337677,
+        "rmse": 0.3049444854259491
+      },
+      "najlepsza_epoka": 77,
+      "przetrenowane_epoki": 97,
+      "czas_treningu_s": 22.805617332458496,
+      "czas_wnioskowania_test_s": 0.003159761428833008,
+      "parametry": 545153,
+      "podzial": 5
+    },
+    {
+      "test": {
+        "srcc": 0.7929565675968737,
+        "plcc": 0.8358224630355835,
+        "krcc": 0.603519856929779,
+        "rmse": 0.30610576272010803
+      },
+      "walidacja": {
+        "srcc": 0.8128189053104693,
+        "plcc": 0.8183615207672119,
+        "krcc": 0.6188490390777588,
+        "rmse": 0.32855886220932007
+      },
+      "najlepsza_epoka": 70,
+      "przetrenowane_epoki": 90,
+      "czas_treningu_s": 20.525763273239136,
+      "czas_wnioskowania_test_s": 0.0030596256256103516,
+      "parametry": 545153,
+      "podzial": 6
+    },
+    {
+      "test": {
+        "srcc": 0.8142417757602242,
+        "plcc": 0.8410490155220032,
+        "krcc": 0.6212419271469116,
+        "rmse": 0.31271663308143616
+      },
+      "walidacja": {
+        "srcc": 0.7916566269097667,
+        "plcc": 0.8122434020042419,
+        "krcc": 0.5995586514472961,
+        "rmse": 0.3368275761604309
+      },
+      "najlepsza_epoka": 68,
+      "przetrenowane_epoki": 88,
+      "czas_treningu_s": 20.128843784332275,
+      "czas_wnioskowania_test_s": 0.0031404495239257812,
+      "parametry": 545153,
+      "podzial": 7
+    },
+    {
+      "test": {
+        "srcc": 0.8112730312670223,
+        "plcc": 0.8317344784736633,
+        "krcc": 0.6202364563941956,
+        "rmse": 0.3148311674594879
+      },
+      "walidacja": {
+        "srcc": 0.8212727804249136,
+        "plcc": 0.832405686378479,
+        "krcc": 0.6279582381248474,
+        "rmse": 0.31652048230171204
+      },
+      "najlepsza_epoka": 77,
+      "przetrenowane_epoki": 97,
+      "czas_treningu_s": 22.896090745925903,
+      "czas_wnioskowania_test_s": 0.003408670425415039,
+      "parametry": 545153,
+      "podzial": 8
+    },
+    {
+      "test": {
+        "srcc": 0.8245296166231987,
+        "plcc": 0.843649685382843,
+        "krcc": 0.6324991583824158,
+        "rmse": 0.3026019036769867
+      },
+      "walidacja": {
+        "srcc": 0.7776135489847974,
+        "plcc": 0.8143560886383057,
+        "krcc": 0.5846595764160156,
+        "rmse": 0.32411426305770874
+      },
+      "najlepsza_epoka": 59,
+      "przetrenowane_epoki": 79,
+      "czas_treningu_s": 18.43815541267395,
+      "czas_wnioskowania_test_s": 0.0033490657806396484,
+      "parametry": 545153,
+      "podzial": 9
+    }
+  ]
+}

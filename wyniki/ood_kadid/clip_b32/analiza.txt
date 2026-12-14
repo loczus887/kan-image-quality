@@ -1,0 +1,28 @@
+Ekstraktor: CLIP ViT-B/32. SRCC na niewidzianych typach (srednia z 10 podzialow po obrazach referencyjnych).
+pominieta grupa         MLP MLP dop.  FastKAN | MLP wid. dop.wid. KAN wid.
+brak                 0.7620   0.7478   0.7240 |   0.7620   0.7478   0.7240
+rozmycie             0.8049   0.7934   0.7571 |   0.7457   0.7370   0.6918
+kolor                0.5912   0.5699   0.5445 |   0.7506   0.7420   0.6926
+kompresja            0.7495   0.7415   0.7389 |   0.7473   0.7358   0.7173
+szum                 0.5919   0.5719   0.5381 |   0.7728   0.7624   0.7461
+jasnosc              0.3767   0.3465   0.3035 |   0.7754   0.7690   0.7317
+przestrzenne         0.5941   0.5878   0.5492 |   0.7961   0.7854   0.7705
+ostrosc_kontrast     0.6208   0.6157   0.6023 |   0.7541   0.7569   0.7215
+
+Roznice (Holm na 16 testach, test Nadeau-Bengio, stosunek = test niewidziany / trening)
+brak               MLP             - FastKAN  +0.0380 [-0.0098, +0.0858]  9:1  p 0.1058 p(Holm) 1.0000
+brak               MLP dopasowany  - FastKAN  +0.0238 [-0.0284, +0.0760]  8:2  p 0.3284 p(Holm) 1.0000
+rozmycie           MLP             - FastKAN  +0.0477 [+0.0125, +0.0830]  9:1  p 0.0134 p(Holm) 0.2033
+rozmycie           MLP dopasowany  - FastKAN  +0.0363 [+0.0002, +0.0723]  7:3  p 0.0490 p(Holm) 0.5882
+kolor              MLP             - FastKAN  +0.0467 [+0.0062, +0.0872]  8:2  p 0.0285 p(Holm) 0.3699
+kolor              MLP dopasowany  - FastKAN  +0.0255 [-0.0286, +0.0795]  7:3  p 0.3148 p(Holm) 1.0000
+kompresja          MLP             - FastKAN  +0.0106 [-0.0062, +0.0275]  7:3  p 0.1879 p(Holm) 1.0000
+kompresja          MLP dopasowany  - FastKAN  +0.0026 [-0.0259, +0.0312]  7:3  p 0.8387 p(Holm) 1.0000
+szum               MLP             - FastKAN  +0.0538 [+0.0131, +0.0944]  9:1  p 0.0151 p(Holm) 0.2113
+szum               MLP dopasowany  - FastKAN  +0.0338 [-0.0188, +0.0863]  7:3  p 0.1802 p(Holm) 1.0000
+jasnosc            MLP             - FastKAN  +0.0732 [+0.0198, +0.1266]  8:2  p 0.0127 p(Holm) 0.2033
+jasnosc            MLP dopasowany  - FastKAN  +0.0430 [-0.0148, +0.1008]  7:3  p 0.1267 p(Holm) 1.0000
+przestrzenne       MLP             - FastKAN  +0.0449 [-0.0113, +0.1011]  8:2  p 0.1043 p(Holm) 1.0000
+przestrzenne       MLP dopasowany  - FastKAN  +0.0386 [-0.0087, +0.0859]  8:2  p 0.0978 p(Holm) 1.0000
+ostrosc_kontrast   MLP             - FastKAN  +0.0184 [-0.0062, +0.0431]  8:2  p 0.1245 p(Holm) 1.0000
+ostrosc_kontrast   MLP dopasowany  - FastKAN  +0.0134 [-0.0192, +0.0460]  7:3  p 0.3762 p(Holm) 1.0000

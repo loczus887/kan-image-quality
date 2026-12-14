@@ -1,0 +1,8 @@
+.venv/
+dane/
+cechy/
+modele/
+__pycache__/
+*.pyc
+*.log
+*.czesciowe.json

@@ -1,0 +1,48 @@
+{
+  "model": "fastkan_bez_bazy",
+  "ukryte": [
+    256,
+    64
+  ],
+  "siatka": {
+    "lr": [
+      0.0003
+    ],
+    "zanik_wag": [
+      1.0
+    ],
+    "dropout": [
+      0.5
+    ]
+  },
+  "podzialy_strojenia": [
+    2,
+    3
+  ],
+  "najlepszy": {
+    "ustawienia": {
+      "lr": 0.0003,
+      "zanik_wag": 1.0,
+      "dropout": 0.5
+    },
+    "walidacja_srcc": 0.7834582790896196,
+    "walidacja_srcc_podzialy": [
+      0.7794834442168179,
+      0.7874331139624214
+    ]
+  },
+  "wszystkie": [
+    {
+      "ustawienia": {
+        "lr": 0.0003,
+        "zanik_wag": 1.0,
+        "dropout": 0.5
+      },
+      "walidacja_srcc": 0.7834582790896196,
+      "walidacja_srcc_podzialy": [
+        0.7794834442168179,
+        0.7874331139624214
+      ]
+    }
+  ]
+}
